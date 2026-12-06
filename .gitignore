@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+*.pt
+results/**/saliency.npz
+results/**/teacher_predictions.npz
+results/**/assistant_predictions.npz
+results/**/student_*_predictions.npz
+results/**/pooled_taylor_pruning_predictions.npz
+results/**/dasp_conditional_pruning_predictions.npz
+
+runs/
+analysis/figures/*.png
+analysis/figures/*.svg
+analysis/measured_summary.json
+analysis/references.json
